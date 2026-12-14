@@ -102,11 +102,11 @@ Over the years I've been involved in organizing community events, conferences an
 ### 📺 Latest YouTube videos (or podcast)
 
 <!-- YOUTUBE:START -->
+- [374 - L&#39;AI non serve solo a scrivere codice, ma anche a romperlo](https://www.youtube.com/watch?v=nqL9PFkUdUM)
 - [373 - Blazor e AI: cosa c’è oltre la chat?](https://www.youtube.com/watch?v=CzWfEyuIfbw)
 - [372 - Blazor con .NET 11: tutte le novità da conoscere](https://www.youtube.com/watch?v=qQPhGwLu9d0)
 - [371 - ASP.NET Core 11: le novità per chi sviluppa applicazioni web](https://www.youtube.com/watch?v=-voL6m0ilCE)
 - [370 - .NET 11: le novità più interessanti e perché aggiornare](https://www.youtube.com/watch?v=MZhdpAaiuKQ)
-- [Imparare .NET sviluppando - il mio libro! #dotnet #book #dotnet11](https://www.youtube.com/shorts/12hr7IC8EMo)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...](https://www.youtube.com/AndreaDottor)
